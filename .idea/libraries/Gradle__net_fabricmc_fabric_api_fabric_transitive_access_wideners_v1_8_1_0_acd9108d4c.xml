@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: net.fabricmc.fabric-api:fabric-transitive-access-wideners-v1:8.1.0+acd9108d4c" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="net.fabricmc.fabric-api" artifactId="fabric-transitive-access-wideners-v1" version="8.1.0+acd9108d4c" baseVersion="8.1.0+acd9108d4c" />
+    <CLASSES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-transitive-access-wideners-v1/8.1.0+acd9108d4c/d03c3735d4057a1d574c6e8d51fec7d21ab63b5c/fabric-transitive-access-wideners-v1-8.1.0+acd9108d4c.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-transitive-access-wideners-v1/8.1.0+acd9108d4c/fe3c75e312d1946a65f74970aa7bc054237ca25/fabric-transitive-access-wideners-v1-8.1.0+acd9108d4c-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

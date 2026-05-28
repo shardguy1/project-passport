@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: com.mojang:jtracy:natives-macos:1.0.37" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="com.mojang" artifactId="jtracy" version="1.0.37" baseVersion="1.0.37" />
+    <CLASSES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/com.mojang/jtracy/1.0.37/a99fcb63b72fb623534d0ceb71bda4bed9b55b4c/jtracy-1.0.37-natives-macos.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/com.mojang/jtracy/1.0.37/bb5ded9cac574ef76b0c5339bbb848c9c9c3ea1/jtracy-1.0.37-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

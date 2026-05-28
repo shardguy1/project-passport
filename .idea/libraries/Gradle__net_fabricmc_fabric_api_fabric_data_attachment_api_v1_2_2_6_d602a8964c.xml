@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: net.fabricmc.fabric-api:fabric-data-attachment-api-v1:2.2.6+d602a8964c" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="net.fabricmc.fabric-api" artifactId="fabric-data-attachment-api-v1" version="2.2.6+d602a8964c" baseVersion="2.2.6+d602a8964c" />
+    <CLASSES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-data-attachment-api-v1/2.2.6+d602a8964c/91d2f002a7431a412cef7016c5ca7ee2b3c67718/fabric-data-attachment-api-v1-2.2.6+d602a8964c.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-data-attachment-api-v1/2.2.6+d602a8964c/d352a10271c657a5129ecb6e63032ca05d337d2c/fabric-data-attachment-api-v1-2.2.6+d602a8964c-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

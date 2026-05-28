@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: net.fabricmc.fabric-api:fabric-events-interaction-v0:5.2.1+a67251b84c" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="net.fabricmc.fabric-api" artifactId="fabric-events-interaction-v0" version="5.2.1+a67251b84c" baseVersion="5.2.1+a67251b84c" />
+    <CLASSES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-events-interaction-v0/5.2.1+a67251b84c/cf25f4932ae4d3df49bf5ad0c69be40f8abda289/fabric-events-interaction-v0-5.2.1+a67251b84c.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-events-interaction-v0/5.2.1+a67251b84c/a868f3995be12fdae16a3fd8f71cd3635c1eb097/fabric-events-interaction-v0-5.2.1+a67251b84c-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

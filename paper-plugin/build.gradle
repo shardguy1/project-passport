@@ -1,0 +1,23 @@
+plugins {
+    id 'java'
+}
+
+repositories {
+    mavenCentral()
+    // Add the PaperMC repository to find the API
+    maven {
+        url = uri("https://repo.papermc.io/repository/maven-public/")
+    }
+}
+
+dependencies {
+    compileOnly("io.papermc.paper:paper-api:26.1.2.build.+")
+}
+
+processResources {
+    def props = [version: project.version]
+    inputs.properties props
+    filesMatching('paper-plugin.yml') {
+        expand props
+    }
+}

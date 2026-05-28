@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/passport.iml" filepath="$PROJECT_DIR$/.idea/modules/passport.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/fabric-mod/passport.fabric-mod.iml" filepath="$PROJECT_DIR$/.idea/modules/fabric-mod/passport.fabric-mod.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/fabric-mod/passport.fabric-mod.main.iml" filepath="$PROJECT_DIR$/.idea/modules/fabric-mod/passport.fabric-mod.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/fabric-mod/passport.fabric-mod.test.iml" filepath="$PROJECT_DIR$/.idea/modules/fabric-mod/passport.fabric-mod.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/paper-plugin/passport.paper-plugin.iml" filepath="$PROJECT_DIR$/.idea/modules/paper-plugin/passport.paper-plugin.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/paper-plugin/passport.paper-plugin.main.iml" filepath="$PROJECT_DIR$/.idea/modules/paper-plugin/passport.paper-plugin.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/paper-plugin/passport.paper-plugin.test.iml" filepath="$PROJECT_DIR$/.idea/modules/paper-plugin/passport.paper-plugin.test.iml" />
+    </modules>
+  </component>
+</project>

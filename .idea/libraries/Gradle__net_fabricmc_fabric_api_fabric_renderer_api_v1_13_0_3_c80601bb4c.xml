@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: net.fabricmc.fabric-api:fabric-renderer-api-v1:13.0.3+c80601bb4c" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="net.fabricmc.fabric-api" artifactId="fabric-renderer-api-v1" version="13.0.3+c80601bb4c" baseVersion="13.0.3+c80601bb4c" />
+    <CLASSES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-renderer-api-v1/13.0.3+c80601bb4c/15b7e69feefe6e4157134633f96c62a80b41f44a/fabric-renderer-api-v1-13.0.3+c80601bb4c.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-renderer-api-v1/13.0.3+c80601bb4c/80828fcc57b374c37817c03261241239bb39f2c/fabric-renderer-api-v1-13.0.3+c80601bb4c-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

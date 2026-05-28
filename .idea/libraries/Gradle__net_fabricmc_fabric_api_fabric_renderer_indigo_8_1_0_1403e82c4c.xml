@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: net.fabricmc.fabric-api:fabric-renderer-indigo:8.1.0+1403e82c4c" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="net.fabricmc.fabric-api" artifactId="fabric-renderer-indigo" version="8.1.0+1403e82c4c" baseVersion="8.1.0+1403e82c4c" />
+    <CLASSES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-renderer-indigo/8.1.0+1403e82c4c/2a11c1c6826ec7e4254d1cfa20f2f9b50da0ec7f/fabric-renderer-indigo-8.1.0+1403e82c4c.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-renderer-indigo/8.1.0+1403e82c4c/f8c3ad11b5484a0a156cbdbb1608d725762fa389/fabric-renderer-indigo-8.1.0+1403e82c4c-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

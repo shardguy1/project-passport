@@ -1,0 +1,6 @@
+name: Passport
+version: 1.0.0
+main: com.passport.paper.PassportPlugin
+api-version: '26.1.2'
+author: Shardguy
+description: Acts like a passport for your mods.

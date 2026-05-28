@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: net.fabricmc.fabric-api:fabric-convention-tags-v2:4.6.0+e47fb87c4c" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="net.fabricmc.fabric-api" artifactId="fabric-convention-tags-v2" version="4.6.0+e47fb87c4c" baseVersion="4.6.0+e47fb87c4c" />
+    <CLASSES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-convention-tags-v2/4.6.0+e47fb87c4c/40a40554e3e4d37b5640c0198bc81a1b94735f2c/fabric-convention-tags-v2-4.6.0+e47fb87c4c.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-convention-tags-v2/4.6.0+e47fb87c4c/98ccf456f515169f4ea14bd28a63d73d49fc97f0/fabric-convention-tags-v2-4.6.0+e47fb87c4c-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

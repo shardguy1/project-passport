@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: net.fabricmc.fabric-api:fabric-gametest-api-v1:4.0.15+00a1fba64c" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="net.fabricmc.fabric-api" artifactId="fabric-gametest-api-v1" version="4.0.15+00a1fba64c" baseVersion="4.0.15+00a1fba64c" />
+    <CLASSES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-gametest-api-v1/4.0.15+00a1fba64c/99dddf025652afece2f37a5f857c6ee5f7feedb1/fabric-gametest-api-v1-4.0.15+00a1fba64c.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-gametest-api-v1/4.0.15+00a1fba64c/f8a1519195593d1d2ee2235b06fd41df527c46fd/fabric-gametest-api-v1-4.0.15+00a1fba64c-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

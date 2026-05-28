@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: net.fabricmc.fabric-api:fabric-data-generation-api-v1:24.2.0+73b1f9054c" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="net.fabricmc.fabric-api" artifactId="fabric-data-generation-api-v1" version="24.2.0+73b1f9054c" baseVersion="24.2.0+73b1f9054c" />
+    <CLASSES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-data-generation-api-v1/24.2.0+73b1f9054c/d5dcd98301b93a9b2470d354d150327e264797c5/fabric-data-generation-api-v1-24.2.0+73b1f9054c.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-data-generation-api-v1/24.2.0+73b1f9054c/a9d947eb368428d2471b90c1d63c30d6fa5a5049/fabric-data-generation-api-v1-24.2.0+73b1f9054c-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>
